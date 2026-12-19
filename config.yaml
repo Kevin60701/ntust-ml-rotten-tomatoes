@@ -1,0 +1,41 @@
+project:
+  name: "NTUST_ML_2026_RottenTomatoes"
+  seed: 42
+  dataset_name: "cornell-movie-review-data/rotten_tomatoes"
+
+paths:
+  results_dir: "results"
+  figures_dir: "figures"
+  data_dir: "data"
+
+cross_validation:
+  n_splits: 5          # 可視算力改為 10 (指南建議 10-fold x 5 repeats)
+  n_repeats: 3         # 傳統模型跑重複交叉驗證
+
+feature_engineering:
+  chi2_k_values: [500, 1000, 3000, 5000, 10000]
+  knn_k_values: [5, 15, 31]
+
+deep_learning:
+  # 若無 GPU，可將 models 縮減為僅保留 distilbert-base-uncased
+  models:
+    - "distilbert-base-uncased"
+    - "roberta-base"
+    - "microsoft/deberta-v3-base"
+  max_length: 128
+  batch_size: 32       # Fits 4GB VRAM with dynamic padding; fp32 is 4.5x faster than fp16 on GTX 1650 (no Tensor Cores)
+  grad_accum_steps: 1
+  learning_rate: 2.0e-5
+  epochs: 3
+  weight_decay: 0.01
+  fp16: false          # Auto-disabled on GTX 16-series (TU117 lacks Tensor Cores; fp32 benchmarked 4.5x faster)
+
+data_size_experiment:
+  fractions: [0.01, 0.05, 0.10, 0.25, 0.50, 1.00]
+  dl_model_for_curve: "distilbert-base-uncased"
+
+bonus:
+  enable_domain_knowledge: true
+  enable_transfer_learning: true
+  use_imdb_transfer: false   # 若設為 true 會額外下載 Hugging Face imdb 資料集
+  enable_llm_bonus: false    # 若有設定 API Key 可改為 true

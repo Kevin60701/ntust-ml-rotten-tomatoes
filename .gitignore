@@ -1,0 +1,24 @@
+# Python virtual environments (CRITICAL: do not upload .venv with PyTorch!)
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Model checkpoints & cache (large binaries)
+*.pt
+*.pth
+*.bin
+*.safetensors
+.cache/
+wandb/
+mlruns/

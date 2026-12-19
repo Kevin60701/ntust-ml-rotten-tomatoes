@@ -1,0 +1,546 @@
+{
+  "dataset": "cornell-movie-review-data/rotten_tomatoes",
+  "total_samples": 10662,
+  "splits": {
+    "train": {
+      "n_samples": 8530,
+      "pos_count": 4265,
+      "neg_count": 4265,
+      "pos_ratio": 0.5,
+      "word_len_mean": 20.99,
+      "word_len_std": 9.37,
+      "word_len_median": 20.0,
+      "word_len_p95": 37.0,
+      "word_len_max": 59,
+      "char_len_mean": 113.97,
+      "char_len_max": 267
+    },
+    "validation": {
+      "n_samples": 1066,
+      "pos_count": 533,
+      "neg_count": 533,
+      "pos_ratio": 0.5,
+      "word_len_mean": 21.0,
+      "word_len_std": 9.64,
+      "word_len_median": 21.0,
+      "word_len_p95": 38.0,
+      "word_len_max": 54,
+      "char_len_mean": 114.3,
+      "char_len_max": 263
+    },
+    "test": {
+      "n_samples": 1066,
+      "pos_count": 533,
+      "neg_count": 533,
+      "pos_ratio": 0.5,
+      "word_len_mean": 21.22,
+      "word_len_std": 9.52,
+      "word_len_median": 20.0,
+      "word_len_p95": 38.0,
+      "word_len_max": 52,
+      "char_len_mean": 115.52,
+      "char_len_max": 261
+    }
+  },
+  "duplicates_within_split": {
+    "train": 0,
+    "validation": 0,
+    "test": 0
+  },
+  "cross_split_exact_overlap": {
+    "train_val_overlap": 0,
+    "train_test_overlap": 0,
+    "val_test_overlap": 0
+  },
+  "formatting_characteristics": {
+    "has_space_before_period_pct": 96.82,
+    "has_space_before_comma_pct": 57.9,
+    "has_split_contraction_pct": 0.02,
+    "has_uppercase_chars_pct": 0.0,
+    "has_quotes_pct": 2.57
+  },
+  "non_english_summary": {
+    "total_flagged": 150,
+    "language_counts": {
+      "es": 36,
+      "pt": 24,
+      "fr": 19,
+      "af": 10,
+      "ca": 8,
+      "da": 7,
+      "sv": 7,
+      "it": 6,
+      "nl": 6,
+      "cy": 5,
+      "no": 5,
+      "ro": 4,
+      "et": 4,
+      "de": 3,
+      "tl": 2,
+      "sk": 1,
+      "pl": 1,
+      "cs": 1,
+      "so": 1
+    },
+    "examples": [
+      {
+        "split": "train",
+        "index": 43,
+        "detected_lang": "es",
+        "label": 1,
+        "text": "'compleja e intelectualmente retadora , el ladrón de orquídeas es uno de esos filmes que vale la pena ver precisamente por su originalidad . '"
+      },
+      {
+        "split": "train",
+        "index": 153,
+        "detected_lang": "da",
+        "label": 1,
+        "text": "must be seen to be believed ."
+      },
+      {
+        "split": "train",
+        "index": 182,
+        "detected_lang": "sk",
+        "label": 1,
+        "text": "a very funny movie ."
+      },
+      {
+        "split": "train",
+        "index": 211,
+        "detected_lang": "ro",
+        "label": 1,
+        "text": "[a] rare , beautiful film ."
+      },
+      {
+        "split": "train",
+        "index": 367,
+        "detected_lang": "ca",
+        "label": 1,
+        "text": "jacquot's tosca is a treat ."
+      },
+      {
+        "split": "train",
+        "index": 377,
+        "detected_lang": "af",
+        "label": 1,
+        "text": "go see it and enjoy ."
+      },
+      {
+        "split": "train",
+        "index": 387,
+        "detected_lang": "sv",
+        "label": 1,
+        "text": "a slick , skillful little horror film ."
+      },
+      {
+        "split": "train",
+        "index": 615,
+        "detected_lang": "ro",
+        "label": 1,
+        "text": "it's a masterpiece ."
+      },
+      {
+        "split": "train",
+        "index": 634,
+        "detected_lang": "cy",
+        "label": 1,
+        "text": "good ol' urban legend stuff ."
+      },
+      {
+        "split": "train",
+        "index": 660,
+        "detected_lang": "tl",
+        "label": 1,
+        "text": "it may not be \" last tango in paris \" but . . ."
+      },
+      {
+        "split": "train",
+        "index": 712,
+        "detected_lang": "es",
+        "label": 1,
+        "text": "ofrece una buena oportunidad de cultura ( aunque sea condensada ) que bien vale la pena aprovechar ."
+      },
+      {
+        "split": "train",
+        "index": 715,
+        "detected_lang": "fr",
+        "label": 1,
+        "text": "a vivid cinematic portrait ."
+      },
+      {
+        "split": "train",
+        "index": 717,
+        "detected_lang": "es",
+        "label": 1,
+        "text": "es divertida , visualmente espectacular y muy entretenida . simple y sencillamente te sorprenderá ."
+      },
+      {
+        "split": "train",
+        "index": 778,
+        "detected_lang": "pt",
+        "label": 1,
+        "text": "desta vez , columbus capturou o pomo de ouro ."
+      },
+      {
+        "split": "train",
+        "index": 802,
+        "detected_lang": "es",
+        "label": 1,
+        "text": "más sarcástica , divertida y demencial que su predecesora , es un buen ejemplo de lo que es el cine de entretenimiento puro y sin complejos ."
+      },
+      {
+        "split": "train",
+        "index": 858,
+        "detected_lang": "es",
+        "label": 1,
+        "text": "uno de los policiales más interesantes de los últimos tiempos ."
+      },
+      {
+        "split": "train",
+        "index": 985,
+        "detected_lang": "it",
+        "label": 1,
+        "text": "a potent allegorical love story ."
+      },
+      {
+        "split": "train",
+        "index": 1066,
+        "detected_lang": "ro",
+        "label": 1,
+        "text": "a deep and meaningful film ."
+      },
+      {
+        "split": "train",
+        "index": 1129,
+        "detected_lang": "pt",
+        "label": 1,
+        "text": "ao sair do cinema , eu estava feliz e com saudades de um tempo em que , para mim , a existência de papai noel era um fato inquestionável ."
+      },
+      {
+        "split": "train",
+        "index": 1198,
+        "detected_lang": "ca",
+        "label": 1,
+        "text": "a quiet , pure , elliptical film"
+      }
+    ]
+  },
+  "top_content_words": [
+    {
+      "word": "but",
+      "count": 1326
+    },
+    {
+      "word": "film",
+      "count": 1258
+    },
+    {
+      "word": "movie",
+      "count": 1116
+    },
+    {
+      "word": "not",
+      "count": 656
+    },
+    {
+      "word": "one",
+      "count": 598
+    },
+    {
+      "word": "like",
+      "count": 587
+    },
+    {
+      "word": "about",
+      "count": 582
+    },
+    {
+      "word": "more",
+      "count": 576
+    },
+    {
+      "word": "than",
+      "count": 540
+    },
+    {
+      "word": "all",
+      "count": 531
+    },
+    {
+      "word": "what",
+      "count": 394
+    },
+    {
+      "word": "story",
+      "count": 387
+    },
+    {
+      "word": "there",
+      "count": 382
+    },
+    {
+      "word": "who",
+      "count": 375
+    },
+    {
+      "word": "too",
+      "count": 368
+    },
+    {
+      "word": "just",
+      "count": 368
+    },
+    {
+      "word": "can",
+      "count": 368
+    },
+    {
+      "word": "out",
+      "count": 361
+    },
+    {
+      "word": "into",
+      "count": 330
+    },
+    {
+      "word": "good",
+      "count": 329
+    },
+    {
+      "word": "most",
+      "count": 316
+    },
+    {
+      "word": "even",
+      "count": 307
+    },
+    {
+      "word": "time",
+      "count": 304
+    },
+    {
+      "word": "much",
+      "count": 301
+    },
+    {
+      "word": "comedy",
+      "count": 301
+    }
+  ],
+  "most_positive_log_odds_words": [
+    {
+      "word": "engrossing",
+      "log_odds": 2.65,
+      "pos": 27,
+      "neg": 1
+    },
+    {
+      "word": "flaws",
+      "log_odds": 2.363,
+      "pos": 20,
+      "neg": 1
+    },
+    {
+      "word": "absorbing",
+      "log_odds": 2.314,
+      "pos": 19,
+      "neg": 1
+    },
+    {
+      "word": "refreshing",
+      "log_odds": 2.314,
+      "pos": 19,
+      "neg": 1
+    },
+    {
+      "word": "culture",
+      "log_odds": 2.288,
+      "pos": 38,
+      "neg": 3
+    },
+    {
+      "word": "touching",
+      "log_odds": 2.263,
+      "pos": 37,
+      "neg": 3
+    },
+    {
+      "word": "wonderful",
+      "log_odds": 2.208,
+      "pos": 26,
+      "neg": 2
+    },
+    {
+      "word": "portrait",
+      "log_odds": 2.208,
+      "pos": 44,
+      "neg": 4
+    },
+    {
+      "word": "provides",
+      "log_odds": 2.171,
+      "pos": 25,
+      "neg": 2
+    },
+    {
+      "word": "delightful",
+      "log_odds": 2.004,
+      "pos": 21,
+      "neg": 2
+    },
+    {
+      "word": "powerful",
+      "log_odds": 1.985,
+      "pos": 35,
+      "neg": 4
+    },
+    {
+      "word": "warm",
+      "log_odds": 1.921,
+      "pos": 26,
+      "neg": 3
+    },
+    {
+      "word": "beautiful",
+      "log_odds": 1.908,
+      "pos": 39,
+      "neg": 5
+    },
+    {
+      "word": "examination",
+      "log_odds": 1.908,
+      "pos": 19,
+      "neg": 2
+    },
+    {
+      "word": "captures",
+      "log_odds": 1.857,
+      "pos": 18,
+      "neg": 2
+    }
+  ],
+  "most_negative_log_odds_words": [
+    {
+      "word": "unfunny",
+      "log_odds": -3.167,
+      "pos": 0,
+      "neg": 23
+    },
+    {
+      "word": "boring",
+      "log_odds": -2.453,
+      "pos": 3,
+      "neg": 46
+    },
+    {
+      "word": "mediocre",
+      "log_odds": -2.34,
+      "pos": 1,
+      "neg": 20
+    },
+    {
+      "word": "flat",
+      "log_odds": -2.324,
+      "pos": 2,
+      "neg": 30
+    },
+    {
+      "word": "generic",
+      "log_odds": -2.291,
+      "pos": 1,
+      "neg": 19
+    },
+    {
+      "word": "dull",
+      "log_odds": -2.291,
+      "pos": 5,
+      "neg": 59
+    },
+    {
+      "word": "stupid",
+      "log_odds": -2.186,
+      "pos": 2,
+      "neg": 26
+    },
+    {
+      "word": "bland",
+      "log_odds": -2.026,
+      "pos": 2,
+      "neg": 22
+    },
+    {
+      "word": "waste",
+      "log_odds": -1.835,
+      "pos": 2,
+      "neg": 18
+    },
+    {
+      "word": "fails",
+      "log_odds": -1.808,
+      "pos": 5,
+      "neg": 36
+    },
+    {
+      "word": "bad",
+      "log_odds": -1.798,
+      "pos": 28,
+      "neg": 176
+    },
+    {
+      "word": "numbers",
+      "log_odds": -1.781,
+      "pos": 3,
+      "neg": 23
+    },
+    {
+      "word": "jokes",
+      "log_odds": -1.723,
+      "pos": 5,
+      "neg": 33
+    },
+    {
+      "word": "neither",
+      "log_odds": -1.723,
+      "pos": 5,
+      "neg": 33
+    },
+    {
+      "word": "loud",
+      "log_odds": -1.694,
+      "pos": 3,
+      "neg": 21
+    }
+  ],
+  "contrastive_markers": {
+    "but": {
+      "count": 1613,
+      "pct": 15.13,
+      "pos_rate": 0.478
+    },
+    "yet": {
+      "count": 124,
+      "pct": 1.16,
+      "pos_rate": 0.5887
+    },
+    "however": {
+      "count": 30,
+      "pct": 0.28,
+      "pos_rate": 0.4
+    },
+    "though": {
+      "count": 158,
+      "pct": 1.48,
+      "pos_rate": 0.5696
+    },
+    "although": {
+      "count": 61,
+      "pct": 0.57,
+      "pos_rate": 0.6066
+    },
+    "any_contrastive": {
+      "count": 1951,
+      "pct": 18.3,
+      "pos_rate": 0.4921
+    }
+  }
+}

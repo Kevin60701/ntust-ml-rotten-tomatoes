@@ -1,0 +1,51 @@
+text,y_true,y_pred,prob_pos,confidence
+mariah carey gives us another peek at some of the magic we saw in glitter here in wisegirls .,0,1,0.9973111152648926,0.9973111152648926
+what [frei] gives us . . . is a man who uses the damage of war -- far more often than the warfare itself -- to create the kind of art shots that fill gallery shows .,0,1,0.9969195127487184,0.9969195127487184
+the densest distillation of roberts' movies ever made .,0,1,0.9962019324302672,0.9962019324302672
+one regards reign of fire with awe . what a vast enterprise has been marshaled in the service of such a minute idea .,0,1,0.99591726064682,0.99591726064682
+"diaz , applegate , blair and posey are suitably kooky which should appeal to women and they strip down often enough to keep men alert , if not amused .",0,1,0.9955744743347168,0.9955744743347168
+what begins as a film in the tradition of the graduate quickly switches into something more recyclable than significant .,1,0,0.0044279219582676,0.9955720780417324
+"the film has too many spots where it's on slippery footing , but is acceptable entertainment for the entire family and one that's especially fit for the kiddies .",0,1,0.9952585101127625,0.9952585101127625
+has enough gun battles and throwaway humor to cover up the yawning chasm where the plot should be .,1,0,0.0049412124790251,0.9950587875209749
+"where this was lazy but enjoyable , a formula comedy redeemed by its stars , that is even lazier and far less enjoyable .",1,0,0.0049496036954224,0.9950503963045776
+a movie where story is almost an afterthought amidst a swirl of colors and inexplicable events .,1,0,0.0057936147786676,0.9942063852213324
+the stunt work is top-notch ; the dialogue and drama often food-spittingly funny .,0,1,0.994191586971283,0.994191586971283
+too daft by half . . . but supremely good natured .,0,1,0.9941598176956176,0.9941598176956176
+"devotees of star trek ii : the wrath of khan will feel a nagging sense of deja vu , and the grandeur of the best next generation episodes is lacking .",1,0,0.0062511800788342,0.9937488199211658
+i'd rather watch a rerun of the powerpuff girls,1,0,0.0067312447354197,0.9932687552645802
+"the script's snazzy dialogue establishes a realistic atmosphere that involves us in the unfolding crisis , but the lazy plotting ensures that little of our emotional investment pays off .",1,0,0.0067362547852098,0.9932637452147902
+the world needs more filmmakers with passionate enthusiasms like martin scorsese . but it doesn't need gangs of new york .,0,1,0.9931570887565612,0.9931570887565612
+an encouraging effort from mccrudden,0,1,0.99264258146286,0.99264258146286
+"seeing as the film lacks momentum and its position remains mostly undeterminable , the director's experiment is a successful one .",0,1,0.992463231086731,0.992463231086731
+"although i didn't hate this one , it's not very good either . it can be safely recommended as a video/dvd babysitter .",1,0,0.007644647732377,0.992355352267623
+an almost unbearably morbid love story .,1,0,0.0079542445018887,0.9920457554981112
+"missteps take what was otherwise a fascinating , riveting story and send it down the path of the mundane .",1,0,0.0079646967351436,0.9920353032648564
+"harvard man is a semi-throwback , a reminiscence without nostalgia or sentimentality .",0,1,0.992024064064026,0.992024064064026
+"though its rather routine script is loaded with familiar situations , the movie has a cinematic fluidity and sense of intelligence that makes it work more than it probably should .",0,1,0.9919580221176147,0.9919580221176147
+suffers from its timid parsing of the barn-side target of sons trying to breach gaps in their relationships with their fathers .,1,0,0.009023455902934,0.990976544097066
+"in moonlight mile , no one gets shut out of the hug cycle .",0,1,0.990744411945343,0.990744411945343
+"this is a children's film in the truest sense . it's packed with adventure and a worthwhile environmental message , so it's great for the kids . parents , on the other hand , will be ahead of the plot at all times , and there isn't enough clever innuendo to fil",0,1,0.9904257655143738,0.9904257655143738
+"i just saw this movie . . . well , it's probably not accurate to call it a movie .",1,0,0.0105589348822832,0.9894410651177168
+"road to perdition does display greatness , and it's worth seeing . but it also comes with the laziness and arrogance of a thing that already knows it's won .",1,0,0.0110697699710726,0.9889302300289274
+"violent , vulgar and forgettably entertaining .",0,1,0.9880725145339966,0.9880725145339966
+"it takes you somewhere you're not likely to have seen before , but beneath the exotic surface ( and exotic dancing ) it's surprisingly old-fashioned .",0,1,0.987572431564331,0.987572431564331
+narc is all menace and atmosphere .,0,1,0.9860970377922058,0.9860970377922058
+the modern remake of dumas's story is long on narrative and ( too ) short on action .,1,0,0.0141077488660812,0.9858922511339188
+"entertains not so much because of its music or comic antics , but through the perverse pleasure of watching disney scrape the bottom of its own cracker barrel .",0,1,0.9855587482452391,0.9855587482452391
+"never again , while nothing special , is pleasant , diverting and modest -- definitely a step in the right direction .",0,1,0.9774639010429382,0.9774639010429382
+bring on the sequel .,1,0,0.0249461233615875,0.9750538766384125
+"made-up lampoons the moviemaking process itself , while shining a not particularly flattering spotlight on america's skin-deep notions of pulchritude .",1,0,0.0261227302253246,0.9738772697746754
+"the beautiful , unusual music is this film's chief draw , but its dreaminess may lull you to sleep .",0,1,0.9734405279159546,0.9734405279159546
+"it's like rocky and bullwinkle on speed , but that's neither completely enlightening , nor does it catch the intensity of the movie's strangeness .",1,0,0.0270860362797975,0.9729139637202024
+"i had a dream that a smart comedy would come along to rescue me from a summer of teen-driven , toilet-humor codswallop , and its name was earnest .",1,0,0.0284921694546937,0.9715078305453063
+"hey arnold ! is now stretched to barely feature length , with a little more attention paid to the animation . still , the updated dickensian sensibility of writer craig bartlett's story is appealing .",0,1,0.9711809158325196,0.9711809158325196
+""" . . . something appears to have been lost in the translation this time . the importance of being earnest movie seems to be missing a great deal of the acerbic repartee of the play . """,1,0,0.0295638088136911,0.9704361911863089
+"franco is an excellent choice for the walled-off but combustible hustler , but he does not give the transcendent performance sonny needs to overcome gaps in character development and story logic .",1,0,0.0304155088961124,0.9695844911038876
+"a very familiar tale , one that's been told by countless filmmakers about italian- , chinese- , irish- , latin- , indian- , russian- and other hyphenate american young men struggling to balance conflicting cultural messages .",0,1,0.9691604375839232,0.9691604375839232
+"the film didn't move me one way or the other , but it was an honest effort and if you want to see a flick about telemarketers this one will due .",0,1,0.96786367893219,0.96786367893219
+""" not really as bad as you might think ! """,0,1,0.9674258828163148,0.9674258828163148
+"as well-acted and well-intentioned as all or nothing is , however , the film comes perilously close to being too bleak , too pessimistic and too unflinching for its own good .",1,0,0.0344188921153545,0.9655811078846455
+the armenian genocide deserves a more engaged and honest treatment .,0,1,0.9598122239112854,0.9598122239112854
+"( it ) highlights not so much the crime lord's messianic bent , but spacey's .",0,1,0.9551182985305786,0.9551182985305786
+your children will be occupied for 72 minutes .,1,0,0.0470926202833652,0.9529073797166348
+the film's desire to be liked sometimes undermines the possibility for an exploration of the thornier aspects of the nature/nurture argument in regards to homosexuality .,1,0,0.0569077469408512,0.9430922530591488
